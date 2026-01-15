@@ -1,0 +1,17 @@
+_id,name,unit,calories_per_unit,protein_per_unit,price_per_unit,tags
+ingredient_chicken_breast,Chicken Breast,g,1.65,0.31,0.08,"meat,protein,non-dairy"
+ingredient_eggs,Eggs,g,1.55,0.13,0.02,"protein,animal"
+ingredient_rice,Rice,g,1.3,0.028,0.01,"carb,vegan"
+ingredient_pasta,Pasta,g,1.31,0.045,0.012,"carb,vegetarian"
+ingredient_lentils,Lentils,g,1.16,0.09,0.008,"protein,vegan,cheap"
+ingredient_chickpeas,Chickpeas,g,1.64,0.085,0.009,"protein,vegan"
+ingredient_potatoes,Potatoes,g,0.77,0.02,0.005,"carb,vegan,cheap"
+ingredient_tomatoes,Tomatoes,g,0.18,0.009,0.004,"vegan,low-cal"
+ingredient_onion,Onion,g,0.4,0.011,0.004,"vegan,cheap"
+ingredient_olive_oil,Olive Oil,g,8.84,0.0,0.07,"fat,vegan"
+ingredient_milk,Milk,g,0.42,0.034,0.006,dairy
+ingredient_yogurt,Yogurt,g,0.59,0.1,0.009,"dairy,protein"
+ingredient_cheese,Cheese,g,4.02,0.25,0.04,"dairy,protein"
+ingredient_tuna,Tuna (canned),g,1.32,0.29,0.03,"protein,fish"
+ingredient_banana,Banana,g,0.89,0.011,0.005,"fruit,carb"
+ingredient_apple,Apple,g,0.52,0.003,0.004,fruit

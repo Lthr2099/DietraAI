@@ -1,0 +1,21 @@
+_id,name,ingredients,tags,estimated_time_min
+recipe_chicken_rice,Chicken & Rice,ingredient_chicken_breast:200|ingredient_rice:150,"high-protein,budget",25
+recipe_chicken_potatoes,Chicken & Potatoes,ingredient_chicken_breast:200|ingredient_potatoes:250,"high-protein,budget",30
+recipe_omelette,Simple Omelette,ingredient_eggs:200|ingredient_onion:50,"protein,quick",10
+recipe_omelette_potatoes,Omelette with Potatoes,ingredient_eggs:200|ingredient_potatoes:200,"protein,budget",20
+recipe_lentil_rice,Lentil Rice Bowl,ingredient_lentils:200|ingredient_rice:150,"vegan,cheap,protein",30
+recipe_lentil_potato,Lentils with Potatoes,ingredient_lentils:200|ingredient_potatoes:200,"vegan,cheap",35
+recipe_chickpea_tomato,Chickpeas with Tomato,ingredient_chickpeas:200|ingredient_tomatoes:150|ingredient_onion:50,"vegan,cheap",25
+recipe_chickpea_rice,Chickpeas & Rice,ingredient_chickpeas:200|ingredient_rice:150,"vegan,budget",30
+recipe_tuna_pasta,Tuna Pasta,ingredient_tuna:150|ingredient_pasta:180,"protein,quick",25
+recipe_tuna_rice,Tuna & Rice,ingredient_tuna:150|ingredient_rice:150,"protein,budget",20
+recipe_pasta_tomato,Pasta with Tomato Sauce,ingredient_pasta:180|ingredient_tomatoes:200|ingredient_onion:50,"vegetarian,budget",25
+recipe_rice_tomato,Rice with Tomato,ingredient_rice:150|ingredient_tomatoes:200|ingredient_onion:50,"vegan,cheap",25
+recipe_potato_olive,Roasted Potatoes,ingredient_potatoes:300|ingredient_olive_oil:20,"vegan,cheap",35
+recipe_eggs_rice,Egg Fried Rice,ingredient_eggs:150|ingredient_rice:150|ingredient_onion:50,"protein,budget",20
+recipe_milk_banana,Milk & Banana Smoothie,ingredient_milk:250|ingredient_banana:120,quick,5
+recipe_yogurt_banana,Yogurt Banana Bowl,ingredient_yogurt:200|ingredient_banana:120,"protein,quick",5
+recipe_yogurt_apple,Yogurt Apple Bowl,ingredient_yogurt:200|ingredient_apple:150,"protein,quick",5
+recipe_cheese_omelette,Cheese Omelette,ingredient_eggs:200|ingredient_cheese:60,protein,15
+recipe_rice_milk,Rice with Milk,ingredient_rice:150|ingredient_milk:250,vegetarian,25
+recipe_fruit_bowl,Fruit Bowl,ingredient_banana:120|ingredient_apple:150,"vegan,light",5

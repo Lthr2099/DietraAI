@@ -1,0 +1,5 @@
+_id,name,unit,daily_recommended,category
+nutrient_calories,Calories,kcal,2000,energy
+nutrient_protein,Protein,g,50,macronutrient
+nutrient_fat,Fat,g,70,macronutrient
+nutrient_carbohydrates,Carbohydrates,g,260,macronutrient
